@@ -13,7 +13,7 @@ Live site: https://aqeelshah.github.io/online-shopping-website/
 - Free shipping on orders over 499 kr.
 - Demo checkout with order confirmation
 - Responsive design for mobile, tablet and desktop
-- Automatic deployment to GitHub Pages with GitHub Actions
+- Live deployment with GitHub Pages from the `docs/` folder
 
 ## Run locally
 
@@ -38,7 +38,6 @@ The production build is created in `dist/online-shopping-website/browser`.
 - TypeScript
 - Angular Signals
 - CSS
-- GitHub Actions
 - GitHub Pages
 
 Built by Muhammad Raza Aqeel.
