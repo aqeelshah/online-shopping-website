@@ -61,7 +61,7 @@
         @for (product of filteredProducts(); track product.id) {
           <article class="product-card">
             <div class="product-visual" [style.background]="product.gradient">
-              <span>{{ product.initials }}</span>
+              <img class="product-photo" [src]="product.image" [alt]="product.name" loading="lazy" />
               @if (product.badge) { <em>{{ product.badge }}</em> }
             </div>
             <div class="product-body">
